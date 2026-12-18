@@ -1,0 +1,6 @@
+{
+  "name": "ReceiptLens Android — Offline Persian Gallery OCR Search",
+  "description": "Production Kotlin & Jetpack Compose Android application for offline Persian/English gallery OCR search with Room FTS4, Tesseract4Android, and WorkManager auto-indexing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

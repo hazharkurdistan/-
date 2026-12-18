@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">جستجوی رسید</string>
+    <string name="search_placeholder">جستجوی مبلغ، نام، تاریخ یا شماره پیگیری…</string>
+    <string name="scan_notification_channel_name">پردازش آفلاین تصاویر</string>
+    <string name="scan_notification_channel_desc">نمایش وضعیت استخراج متن فارسی و انگلیسی از تصاویر گالری</string>
+    <string name="scan_notification_title">در حال استخراج متن تصاویر</string>
+</resources>

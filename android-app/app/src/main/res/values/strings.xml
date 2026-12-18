@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ReceiptLens</string>
+    <string name="search_placeholder">Search receipts, amounts, names, dates…</string>
+    <string name="scan_notification_channel_name">Gallery OCR Indexing</string>
+    <string name="scan_notification_channel_desc">Shows progress while scanning gallery screenshots offline</string>
+    <string name="scan_notification_title">Indexing gallery text offline</string>
+</resources>
